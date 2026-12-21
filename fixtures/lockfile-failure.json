@@ -1,0 +1,7 @@
+{
+  "id": 1001,
+  "html_url": "https://github.com/example/sample/actions/runs/1001",
+  "name": "Node CI",
+  "head_sha": "demo-commit",
+  "logs": "Run npm ci\nnpm error code EUSAGE\nnpm error `npm ci` can only install packages when your package.json and package-lock.json are not in sync.\nnpm error Missing: @floating-ui/dom@1.8.0 from lock file"
+}
